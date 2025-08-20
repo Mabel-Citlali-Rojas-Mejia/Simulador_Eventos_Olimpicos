@@ -1,4 +1,4 @@
-Simulador de Eventos Olímpicos
+## Simulador de Eventos Olímpicos
 
 Un programa en Python que permite registrar participantes, simular eventos deportivos y generar automáticamente un medallero.
 
